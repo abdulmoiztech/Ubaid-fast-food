@@ -1,0 +1,6 @@
+{
+  "name": "Ubaid Fast Food",
+  "description": "A full-stack website for Ubaid Fast Food in Karachi, Pakistan, featuring dynamic menus, table reservations, and WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
